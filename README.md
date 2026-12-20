@@ -8,6 +8,22 @@ Koleksi AI skill untuk Claude, ChatGPT, Gemini dan tool lain yang sokong format 
 |---|---|
 | [`/idea`](skills/idea/SKILL.md) | Ada idea dalam bidang yang kau tak biasa? Cerita guna bahasa sendiri, dan skill ni tukar jadi brief versi pro, pelan kerja, prompt detail dan jadual term. |
 
+## Install cepat (copy paste je)
+
+Copy ayat bawah, paste dalam AI yang kau guna. AI akan install skill tu untuk kau, atau tunjuk langkah paling mudah kalau dia tak boleh install sendiri.
+
+**/idea**
+
+```
+Tolong install skill AI dari link ni:
+https://raw.githubusercontent.com/HafeezzatZhafran/ai-skill/main/skills/idea/SKILL.md
+
+1. Kalau kau boleh akses fail atau terminal (contoh Claude Code, Codex, Gemini CLI), download fail tu dan simpan dalam folder skills kau sebagai idea/SKILL.md. Untuk Claude Code, lokasinya ~/.claude/skills/idea/SKILL.md. Lepas tu sahkan aku boleh panggil skill tu dengan /idea.
+2. Kalau kau tak boleh install sendiri, baca fail tu dan terangkan langkah paling mudah untuk aku pasang dia dalam app yang aku guna sekarang.
+
+Jangan ubah isi fail tu.
+```
+
 ## Struktur
 
 ```
@@ -63,6 +79,7 @@ Skill ni balas dalam bahasa yang user guna. Untuk Bahasa Melayu, dia guna BM Mal
 1. Buat folder baru: `skills/nama-skill/`
 2. Letak `SKILL.md` dalam folder tu
 3. Tambah satu baris dalam jadual **Senarai skill** di atas
+4. Tambah blok install dalam **Install cepat**: copy blok `/idea`, kemudian tukar `idea` kepada nama skill baru (dalam link, nama folder dan nama command)
 
 ## Lesen
 
