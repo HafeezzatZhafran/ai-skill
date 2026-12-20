@@ -36,17 +36,35 @@ Setiap skill wajib ada `SKILL.md`. Folder tambahan seperti `references/` atau `s
 
 ## Cara guna
 
-### Claude Code
-Copy folder skill yang kau nak (contoh `skills/idea`) ke dalam `~/.claude/skills/`, lepas tu panggil dengan `/nama-skill`.
+Skill dalam repo ni guna format **SKILL.md** (standard Agent Skills). Format yang sama boleh dipakai dalam chat biasa dan dalam tool coding. Yang berbeza cuma cara install.
 
-### Claude (app / web)
-Zip folder skill tu, kemudian upload sebagai skill dalam bahagian Skills di Settings (kalau akaun atau organisasi kau benarkan).
+> Cara paling mudah: guna ayat dalam **Install cepat** di atas.
 
-### Tool lain yang sokong format Agent Skills
-Letak folder skill dalam direktori skills tool tersebut. Rujuk dokumentasi tool masing-masing.
+### Chat biasa
 
-### ChatGPT (Custom GPT) / Gemini (Gems)
-Copy kandungan `SKILL.md` (bahagian lepas `---` yang kedua) dan paste ke ruangan instructions.
+**Claude (app / web / desktop)**
+Download folder skill (contoh `skills/idea`), zip folder tu, kemudian upload dalam bahagian skills app Claude. Bergantung pada plan dan tetapan organisasi kau.
+
+**ChatGPT**
+Sidebar > **Plugins** > tab **Skills** > **Add** > **Upload from your computer**, kemudian pilih fail skill tu.
+Nota: setakat ni Personal Skills tersedia untuk plan Business, Enterprise, Healthcare dan Edu. Kalau tak nampak menu ni, plan kau mungkin belum ada fungsi Skills.
+
+**Gemini**
+Gems dah digantikan dengan **Skills** dalam Gemini app. Buka gemini.google.com (atau app Gemini untuk Mac), pergi ke bahagian Skills, dan cipta skill baru guna fail `SKILL.md` tu. Upload fail belum boleh buat dari app phone.
+
+### Tool coding / agent
+
+Letak folder skill dalam folder skills tool kau, kemudian panggil dengan `/nama-skill` (atau cara panggil tool tu).
+
+| Tool | Lokasi (global) |
+|---|---|
+| Claude Code | `~/.claude/skills/` |
+| Codex | `~/.codex/skills/` |
+| Gemini CLI | `~/.gemini/skills/` |
+| Antigravity | `~/.gemini/antigravity/skills/` |
+| Cursor | `~/.cursor/skills/` |
+
+Lokasi ni boleh berubah ikut versi tool. Kalau skill tak muncul, semak dokumentasi rasmi tool tu.
 
 ---
 
